@@ -1,0 +1,2 @@
+# 禁用 Jekyll，使用纯静态文件
+# 这样 GitHub Pages 会直接部署 dist 文件夹的内容
